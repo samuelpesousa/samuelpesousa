@@ -10,7 +10,6 @@
 
 ---
 
-### 🛠️ Minha Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
@@ -22,7 +21,6 @@
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
-### 📊 Estatísticas e Contribuições
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=samuelpesousa&bg_color=0D1117&color=0E75B6&line=0E75B6&point=0E75B6&area=true&hide_border=true&title_color=0E75B6&custom_title=Gráfico%20de%20Contribuições" alt="Gráfico de Contribuições" width="100%" />
@@ -35,7 +33,6 @@
 
 ---
 
-### 🌐 Conecte-se comigo
 
 <p align="center">
   <a href="https://www.youtube.com/@samuelpesousa" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
